@@ -1,0 +1,15 @@
+HƯỚNG DẪN ĐỔI ICON APP ĐỒNG HỒ (CHỈ CẦN SỬA THƯ MỤC NÀY)
+============================================================
+
+Thư mục này (`app/src/main/custom_icon_res/`) được tách riêng hoàn toàn khỏi code app
+để bạn thay đổi icon đồng hồ Samsung bất cứ lúc nào:
+
+Cách 1 — Dùng ảnh PNG của bạn (nhanh nhất):
+1. Chuẩn bị file ảnh vuông (nên dùng PNG nền trong suốt kích thước 512x512 px).
+2. Xóa file: `drawable/ic_launcher_foreground.xml`
+3. Copy ảnh của bạn vào: `drawable/ic_launcher_foreground.png`
+4. (Tuỳ chọn) Đổi màu nền ở `drawable/ic_launcher_background.xml` (hiện đang là màu đen tuyền `#000000`).
+5. Build lại APK: `gradle :app:assembleDebug`
+
+Cách 2 — Dùng script tự động ở thư mục gốc dự án:
+   ./set_watch_icon.sh /duong/dan/toi/icon_cua_ban.png "#000000"

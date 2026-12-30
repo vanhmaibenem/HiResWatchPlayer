@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">HiRes Watch</string>
+    <string name="notification_channel_name">Phát nhạc Lossless</string>
+</resources>
